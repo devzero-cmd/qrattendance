@@ -1,0 +1,5 @@
+PySide6
+opencv-python
+qrcode[pil]
+openpyxl
+pillow
